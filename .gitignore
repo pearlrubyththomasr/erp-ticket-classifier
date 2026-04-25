@@ -98,6 +98,39 @@ ipython_config.py
 #   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
 #   This is especially recommended for binary packages to ensure reproducibility, and is more
 #   commonly ignored for libraries.
+
+# ERP Ticket Classifier specific
+# Model files and data
+models/
+*.bin
+*.pkl
+data/tickets.json
+
+# Environment and config
+.env
+.env.local
+config.json
+
+# Streamlit
+.streamlit/
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
 # uv.lock
 
 # poetry
