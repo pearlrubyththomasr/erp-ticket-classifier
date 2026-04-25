@@ -225,9 +225,6 @@ Check application logs in the terminal for detailed error messages. Logging leve
 4. Ensure all tests pass
 5. Submit a pull request
 
-## License
-
-[Add your license here]
 
 ## Support
 
